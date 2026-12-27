@@ -1,0 +1,5 @@
+fecha;apunte;concepto;importe_eur;motivo
+2026-11-30;G-21;coste_ventas;600,00;Mercancia vendida neta de devoluciones
+2026-11-30;G-22;gasto_operativo;180,00;Distribucion y almacenaje
+2026-11-30;I-03;alta_inmovilizado;250,00;Equipo de conservacion capitalizado
+2026-11-30;A-04;ajuste_oibda;30,00;Coste extraordinario de traslado incluido en G-22
