@@ -1,0 +1,6 @@
+fecha,categoria,importe,escenario
+2026-11-30,cifra_negocios_neta,1140.00,actual_reportado
+2026-11-30,capex,250.00,actual_reportado
+2026-11-30,oibda,360.00,actual_reportado
+2026-11-30,oibda,30.00,ajuste
+2026-11-30,oibda,390.00,actual_subyacente
